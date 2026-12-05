@@ -76,8 +76,30 @@ Older versions and the release notes are on the
 release has every installer twice, under the fixed name above and under a versioned name. Both
 files are identical.
 
-There are no builds for Intel Macs or Linux. Pre-releases (`-beta`) are marked as such and the
-links above never point to them. Only install one if we asked you to help test it.
+There are no builds for Intel Macs or Linux.
+
+### Versions and early access
+
+Every version has a plain number such as `0.6.1`. A higher number is always the newer version;
+there are no `-beta` or other suffixes.
+
+A new version can come out in two steps:
+
+1. **Early access.** It appears on the Releases page as a pre-release titled
+   `POLYDESK v0.6.1 (Early access)`. Only installations that switched on early access are offered
+   it. The download links above never point to it.
+2. **For everyone.** Once it has proven itself, the same version becomes the latest release. It is
+   the same build with the same files and checksums; nothing is rebuilt.
+
+Some versions skip the first step and go to everyone at once.
+
+To get versions early, open **⚙ Settings → EARLY ACCESS** and switch on **Get early access
+versions**. You can switch it off at any time: the app then stays on the version it has until
+the stable version catches up. It never installs an older version. Early access versions have
+had less testing, so only switch it on if you are happy to report what you find.
+
+The release named `early-access` holds no installer. It is the list the app reads to find early
+access versions; please do not download from it.
 
 ### Installing
 
@@ -179,8 +201,10 @@ country. Current details are on the [pricing page](https://www.tradepolydesk.com
 POLYDESK updates itself. Shortly after launch it checks this repository for a new version and
 shows an **⬆ UPDATE** button in the footer when one is available. Every update is
 cryptographically verified before it installs, so it can only come from us. To check by hand,
-open the account menu → *About* → *CHECK FOR UPDATES*. Beta builds come out often; we recommend
-updating between sessions, not while orders are working.
+open the account menu → *About* → *CHECK FOR UPDATES*. New versions come out often; we recommend
+updating between sessions, not while orders are working. With early access switched on (see
+[Versions and early access](#versions-and-early-access)) the app is also offered versions before
+their general release; *About* then shows `· Early access` next to the version.
 
 ## Privacy
 
