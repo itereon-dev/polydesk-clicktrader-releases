@@ -178,8 +178,9 @@ country. Current details are on the [pricing page](https://www.tradepolydesk.com
   system's keychain (macOS Keychain or Windows Credential Manager). It's never kept in a plain
   file and never sent anywhere. The engine inside the app signs orders on your device, and no
   POLYDESK server sits between you and Polymarket. We can't access, move or freeze your funds.
-- **Risk caps.** Maximum stake per order, maximum open orders and maximum exposure per market are
-  enforced by the engine itself, not just by the interface.
+- **Risk caps (optional).** You can set a maximum stake per order, maximum open orders and maximum
+  exposure per market in ⚙ Settings. The engine itself enforces them, not just the interface. None
+  is set by default.
 - **Kill switch.** The engine starts **disarmed**. Disarming blocks new orders at once, and
   **CANCEL ALL** or **Esc** cancels every working order.
 - **No credentials in the releases.** Anything personal is entered by you after installing and
